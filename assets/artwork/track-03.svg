@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Custom artwork for Everyone by Loyalty Freak Music">
+  <title>Everyone — Loyalty Freak Music</title>
+  <desc>Everyone by Loyalty Freak Music. Custom artwork created for this player.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1530"/>
+      <stop offset=".55" stop-color="#0E0A1A"/>
+      <stop offset="1" stop-color="#08060F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".28" r=".76">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#F472B6" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rule" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#FAF9FF" stroke-opacity=".035"/>
+    </pattern>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#FAF9FF" opacity=".09"/>
+      <circle cx="5" cy="4" r=".5" fill="#FAF9FF" opacity=".05"/>
+    </pattern>
+    <mask id="moonMask">
+      <rect width="600" height="600" fill="#fff"/>
+      <circle cx="486" cy="173" r="106" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <rect width="600" height="600" fill="url(#rule)"/>
+  <rect width="600" height="600" fill="url(#grain)"/>
+  <rect x="22" y="22" width="556" height="556" rx="20" fill="none" stroke="#FAF9FF" stroke-opacity=".10"/>
+  <path d="M22 54V22h32M578 54V22h-32M22 546v32h32M578 546v32h-32" fill="none" stroke="#FAF9FF" stroke-opacity=".18"/>
+
+  <text x="46" y="59" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="3.3" fill="#8B5CF6">ISAI NILAI · OPEN SESSIONS</text>
+  <text x="554" y="59" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#8E86A8">03 / 10</text>
+
+  <text x="44" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="148" font-weight="500" letter-spacing="-10" fill="#FAF9FF" opacity=".93">03</text>
+  <rect x="48" y="268" width="66" height="3" fill="#8B5CF6"/>
+  <text x="48" y="299" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#B7B2C8">LOCAL AUDIO · CC0</text>
+
+    <g>
+      <circle cx="432" cy="220" r="126" fill="none" stroke="#FAF9FF" stroke-opacity=".10"/>
+      <circle cx="432" cy="220" r="88" fill="none" stroke="#FAF9FF" stroke-opacity=".12"/>
+      <circle cx="432" cy="220" r="50" fill="none" stroke="#FAF9FF" stroke-opacity=".15"/>
+      <circle cx="474.0" cy="220.0" r="2.2" fill="#8B5CF6" opacity="0.35"/>
+      <circle cx="388.5" cy="259.9" r="3.1" fill="#F472B6" opacity="0.44"/>
+      <circle cx="438.6" cy="144.3" r="4.0" fill="#FAF9FF" opacity="0.53"/>
+      <circle cx="488.6" cy="293.8" r="4.9" fill="#8B5CF6" opacity="0.62"/>
+      <circle cx="323.7" cy="200.9" r="2.2" fill="#F472B6" opacity="0.71"/>
+      <circle cx="467.4" cy="197.4" r="3.1" fill="#FAF9FF" opacity="0.35"/>
+      <circle cx="416.7" cy="277.0" r="4.0" fill="#8B5CF6" opacity="0.44"/>
+      <circle cx="396.9" cy="152.6" r="4.9" fill="#F472B6" opacity="0.53"/>
+      <circle cx="519.4" cy="251.8" r="2.2" fill="#FAF9FF" opacity="0.62"/>
+      <circle cx="330.4" cy="262.1" r="3.1" fill="#8B5CF6" opacity="0.71"/>
+      <circle cx="449.7" cy="181.9" r="4.0" fill="#F472B6" opacity="0.35"/>
+      <circle cx="449.7" cy="276.3" r="4.9" fill="#FAF9FF" opacity="0.44"/>
+      <circle cx="366.2" cy="182.0" r="2.2" fill="#8B5CF6" opacity="0.53"/>
+      <circle cx="522.8" cy="199.9" r="3.1" fill="#F472B6" opacity="0.62"/>
+      <circle cx="368.9" cy="310.1" r="4.0" fill="#FAF9FF" opacity="0.71"/>
+      <circle cx="426.5" cy="178.4" r="4.9" fill="#8B5CF6" opacity="0.35"/>
+      <circle cx="477.2" cy="257.9" r="2.2" fill="#F472B6" opacity="0.44"/>
+      <circle cx="356.1" cy="223.3" r="3.1" fill="#FAF9FF" opacity="0.53"/>
+      <circle cx="497.8" cy="154.2" r="4.0" fill="#8B5CF6" opacity="0.62"/>
+      <circle cx="427.2" cy="329.9" r="4.9" fill="#F472B6" opacity="0.71"/>
+      <circle cx="404" cy="208" r="33" fill="#8B5CF6" opacity=".20"/>
+      <circle cx="443" cy="192" r="33" fill="#F472B6" opacity=".20"/>
+      <circle cx="436" cy="239" r="33" fill="#FAF9FF" opacity=".08"/>
+      <path d="M285 220h294" stroke="#8B5CF6" stroke-opacity=".17"/>
+      <path d="M432 80v280" stroke="#8B5CF6" stroke-opacity=".10"/>
+    </g>
+
+  <text x="48" y="438" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">Everyone</text>
+  <text x="50" y="491" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#8B5CF6">LOYALTY FREAK MUSIC</text>
+
+  <rect x="48" y="546" width="504" height="1" fill="#FAF9FF" opacity=".13"/>
+  <text x="48" y="572" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="1.05" fill="#958CAB">Custom Artwork · Created for this Player</text>
+</svg>

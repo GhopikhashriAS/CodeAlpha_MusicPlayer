@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Isai Nilai">
+  <rect width="64" height="64" rx="17" fill="#101010"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="13" fill="none" stroke="#D6AD58" stroke-width="1" opacity=".55"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#D6AD58" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="13" fill="none" stroke="#A9DDF5" stroke-width="1.5" opacity=".85"/>
+  <circle cx="32" cy="32" r="3.5" fill="#FFFFFF"/>
+  <path d="M27 23.5 42 32 27 40.5z" fill="#F5B9D0"/>
+  <path d="M32 6v7M32 51v7M6 32h7M51 32h7" stroke="#F2D99A" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+</svg>

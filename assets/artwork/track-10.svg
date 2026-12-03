@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Custom artwork for Nocturne in E-flat major (Op. 9 No. 2) by Frédéric Chopin">
+  <title>Nocturne in E-flat major (Op. 9 No. 2) — Frédéric Chopin</title>
+  <desc>Nocturne in E-flat major (Op. 9 No. 2) by Frédéric Chopin. Custom artwork created for this player.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1530"/>
+      <stop offset=".55" stop-color="#0E0A1A"/>
+      <stop offset="1" stop-color="#08060F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".28" r=".76">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#8B5CF6" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rule" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#FAF9FF" stroke-opacity=".035"/>
+    </pattern>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#FAF9FF" opacity=".09"/>
+      <circle cx="5" cy="4" r=".5" fill="#FAF9FF" opacity=".05"/>
+    </pattern>
+    <mask id="moonMask">
+      <rect width="600" height="600" fill="#fff"/>
+      <circle cx="486" cy="173" r="106" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <rect width="600" height="600" fill="url(#rule)"/>
+  <rect width="600" height="600" fill="url(#grain)"/>
+  <rect x="22" y="22" width="556" height="556" rx="20" fill="none" stroke="#FAF9FF" stroke-opacity=".10"/>
+  <path d="M22 54V22h32M578 54V22h-32M22 546v32h32M578 546v32h-32" fill="none" stroke="#FAF9FF" stroke-opacity=".18"/>
+
+  <text x="46" y="59" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="3.3" fill="#22D3EE">ISAI NILAI · OPEN SESSIONS</text>
+  <text x="554" y="59" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#8E86A8">10 / 10</text>
+
+  <text x="44" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="148" font-weight="500" letter-spacing="-10" fill="#FAF9FF" opacity=".93">10</text>
+  <rect x="48" y="268" width="66" height="3" fill="#22D3EE"/>
+  <text x="48" y="299" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#B7B2C8">LOCAL AUDIO · CC0</text>
+
+    <g>
+      <circle cx="426" cy="216" r="118" fill="#FAF9FF" opacity=".88" mask="url(#moonMask)"/>
+      <circle cx="426" cy="216" r="132" fill="none" stroke="#22D3EE" stroke-opacity=".22"/>
+      <circle cx="310" cy="144" r="2.0" fill="#FAF9FF" opacity="0.6"/>
+      <circle cx="338" cy="106" r="1.5" fill="#FAF9FF" opacity="0.38"/>
+      <circle cx="520" cy="124" r="2.4" fill="#FAF9FF" opacity="0.7"/>
+      <circle cx="548" cy="220" r="1.6" fill="#FAF9FF" opacity="0.4"/>
+      <circle cx="310" cy="280" r="1.5" fill="#FAF9FF" opacity="0.32"/>
+      <circle cx="540" cy="302" r="2.0" fill="#FAF9FF" opacity="0.5"/>
+      <circle cx="492" cy="88" r="1.4" fill="#FAF9FF" opacity="0.35"/>
+      <circle cx="368" cy="312" r="1.6" fill="#FAF9FF" opacity="0.36"/>
+      <path d="M286 314c28-18 56-18 84 0s56 18 84 0 56-18 84 0" stroke="#22D3EE" stroke-opacity=".34" fill="none" stroke-linecap="round"/>
+      <path d="M300 336c24-13 48-13 72 0s48 13 72 0 48-13 72 0" stroke="#8B5CF6" stroke-opacity=".22" fill="none" stroke-linecap="round"/>
+      <circle cx="318" cy="230" r="4" fill="#8B5CF6" opacity=".55"/>
+    </g>
+
+  <text x="48" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">Nocturne in E-flat major</text>
+  <text x="48" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">(Op. 9 No. 2)</text>
+  <text x="50" y="498" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#22D3EE">FRÉDÉRIC CHOPIN</text>
+
+  <rect x="48" y="546" width="504" height="1" fill="#FAF9FF" opacity=".13"/>
+  <text x="48" y="572" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="1.05" fill="#958CAB">Custom Artwork · Created for this Player</text>
+</svg>

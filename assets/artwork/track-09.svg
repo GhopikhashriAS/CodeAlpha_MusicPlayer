@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Custom artwork for Minute Waltz (Op. 64 No. 1) by Frédéric Chopin">
+  <title>Minute Waltz (Op. 64 No. 1) — Frédéric Chopin</title>
+  <desc>Minute Waltz (Op. 64 No. 1) by Frédéric Chopin. Custom artwork created for this player.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1530"/>
+      <stop offset=".55" stop-color="#0E0A1A"/>
+      <stop offset="1" stop-color="#08060F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".28" r=".76">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#22D3EE" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rule" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#FAF9FF" stroke-opacity=".035"/>
+    </pattern>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#FAF9FF" opacity=".09"/>
+      <circle cx="5" cy="4" r=".5" fill="#FAF9FF" opacity=".05"/>
+    </pattern>
+    <mask id="moonMask">
+      <rect width="600" height="600" fill="#fff"/>
+      <circle cx="486" cy="173" r="106" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <rect width="600" height="600" fill="url(#rule)"/>
+  <rect width="600" height="600" fill="url(#grain)"/>
+  <rect x="22" y="22" width="556" height="556" rx="20" fill="none" stroke="#FAF9FF" stroke-opacity=".10"/>
+  <path d="M22 54V22h32M578 54V22h-32M22 546v32h32M578 546v32h-32" fill="none" stroke="#FAF9FF" stroke-opacity=".18"/>
+
+  <text x="46" y="59" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="3.3" fill="#8B5CF6">ISAI NILAI · OPEN SESSIONS</text>
+  <text x="554" y="59" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#8E86A8">09 / 10</text>
+
+  <text x="44" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="148" font-weight="500" letter-spacing="-10" fill="#FAF9FF" opacity=".93">09</text>
+  <rect x="48" y="268" width="66" height="3" fill="#8B5CF6"/>
+  <text x="48" y="299" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#B7B2C8">LOCAL AUDIO · CC0</text>
+
+    <g>
+      <circle cx="432" cy="222" r="138" fill="#07050D" stroke="#FAF9FF" stroke-opacity=".14"/>
+      <circle cx="432" cy="222" r="128" fill="none" stroke="#8B5CF6" stroke-opacity=".45"/>
+      <path d="M432.0 104.0L432.0 92.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="2.2"/>
+      <path d="M491.0 119.8L497.0 109.4" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M534.2 163.0L544.6 157.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M550.0 222.0L562.0 222.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="2.2"/>
+      <path d="M534.2 281.0L544.6 287.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M491.0 324.2L497.0 334.6" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M432.0 340.0L432.0 352.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="2.2"/>
+      <path d="M373.0 324.2L367.0 334.6" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M329.8 281.0L319.4 287.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M314.0 222.0L302.0 222.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="2.2"/>
+      <path d="M329.8 163.0L319.4 157.0" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M373.0 119.8L367.0 109.4" stroke="#8B5CF6" stroke-opacity=".55" stroke-width="1.1"/>
+      <path d="M432 222V140M432 222l67 43" stroke="#FAF9FF" stroke-opacity=".78" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="432" cy="222" r="7" fill="#8B5CF6"/>
+      <path d="M312 326h240" stroke="#22D3EE" stroke-opacity=".2"/>
+      <circle cx="360" cy="222" r="2.5" fill="#22D3EE"/>
+    </g>
+
+  <text x="48" y="418" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">Minute Waltz</text>
+  <text x="48" y="454" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">(Op. 64 No. 1)</text>
+  <text x="50" y="500" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#8B5CF6">FRÉDÉRIC CHOPIN</text>
+
+  <rect x="48" y="546" width="504" height="1" fill="#FAF9FF" opacity=".13"/>
+  <text x="48" y="572" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="1.05" fill="#958CAB">Custom Artwork · Created for this Player</text>
+</svg>

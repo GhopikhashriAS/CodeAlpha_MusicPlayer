@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" role="img" aria-label="Isai Nilai — Open Listening Room">
+  <rect width="360" height="88" rx="22" fill="#101010"/>
+  <rect x="12" y="12" width="64" height="64" rx="17" fill="#2E2118"/>
+  <circle cx="44" cy="44" r="20" fill="none" stroke="#D6AD58" stroke-width="2.5"/>
+  <circle cx="44" cy="44" r="13" fill="none" stroke="#A9DDF5" stroke-width="1.5" opacity=".85"/>
+  <circle cx="44" cy="44" r="3.5" fill="#FFFFFF"/>
+  <path d="M39 35.5 54 44 39 52.5z" fill="#F5B9D0"/>
+  <text x="92" y="45" font-family="Georgia, Palatino, serif" font-size="30" font-weight="500" letter-spacing="-1" fill="#FFFFFF">Isai Nilai</text>
+  <text x="93" y="66" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2.2" fill="#D6AD58">OPEN LISTENING ROOM</text>
+</svg>

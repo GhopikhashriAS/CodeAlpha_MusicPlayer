@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Custom artwork for No Cadillac by Loyalty Freak Music">
+  <title>No Cadillac — Loyalty Freak Music</title>
+  <desc>No Cadillac by Loyalty Freak Music. Custom artwork created for this player.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1530"/>
+      <stop offset=".55" stop-color="#0E0A1A"/>
+      <stop offset="1" stop-color="#08060F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".28" r=".76">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#22D3EE" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rule" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#FAF9FF" stroke-opacity=".035"/>
+    </pattern>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#FAF9FF" opacity=".09"/>
+      <circle cx="5" cy="4" r=".5" fill="#FAF9FF" opacity=".05"/>
+    </pattern>
+    <mask id="moonMask">
+      <rect width="600" height="600" fill="#fff"/>
+      <circle cx="486" cy="173" r="106" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <rect width="600" height="600" fill="url(#rule)"/>
+  <rect width="600" height="600" fill="url(#grain)"/>
+  <rect x="22" y="22" width="556" height="556" rx="20" fill="none" stroke="#FAF9FF" stroke-opacity=".10"/>
+  <path d="M22 54V22h32M578 54V22h-32M22 546v32h32M578 546v32h-32" fill="none" stroke="#FAF9FF" stroke-opacity=".18"/>
+
+  <text x="46" y="59" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="3.3" fill="#8B5CF6">ISAI NILAI · OPEN SESSIONS</text>
+  <text x="554" y="59" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#8E86A8">01 / 10</text>
+
+  <text x="44" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="148" font-weight="500" letter-spacing="-10" fill="#FAF9FF" opacity=".93">01</text>
+  <rect x="48" y="268" width="66" height="3" fill="#8B5CF6"/>
+  <text x="48" y="299" font-family="'Segoe UI', Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#B7B2C8">LOCAL AUDIO · CC0</text>
+
+    <g>
+      <circle cx="432" cy="222" r="146" fill="#07050D" stroke="#FAF9FF" stroke-opacity=".16"/>
+      <circle cx="432" cy="222" r="132" fill="none" stroke="#FAF9FF" stroke-opacity=".09"/>
+      <circle cx="432" cy="222" r="120" fill="none" stroke="#FAF9FF" stroke-opacity=".08"/>
+      <circle cx="432" cy="222" r="108" fill="none" stroke="#FAF9FF" stroke-opacity=".07"/>
+      <circle cx="432" cy="222" r="96" fill="none" stroke="#FAF9FF" stroke-opacity=".07"/>
+      <circle cx="432" cy="222" r="84" fill="none" stroke="#FAF9FF" stroke-opacity=".06"/>
+      <circle cx="432" cy="222" r="72" fill="none" stroke="#FAF9FF" stroke-opacity=".055"/>
+      <circle cx="432" cy="222" r="60" fill="none" stroke="#FAF9FF" stroke-opacity=".05"/>
+      <circle cx="432" cy="222" r="48" fill="url(#accent)"/>
+      <circle cx="432" cy="222" r="7" fill="#08060F"/>
+      <path d="M292 222a140 140 0 0 1 65-119" fill="none" stroke="#8B5CF6" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+      <circle cx="550" cy="139" r="7" fill="#22D3EE" opacity=".8"/>
+      <path d="M305 330h260" stroke="#8B5CF6" stroke-opacity=".18"/>
+    </g>
+
+  <text x="48" y="438" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="500" letter-spacing="-0.7" fill="#FAF9FF">No Cadillac</text>
+  <text x="50" y="491" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#8B5CF6">LOYALTY FREAK MUSIC</text>
+
+  <rect x="48" y="546" width="504" height="1" fill="#FAF9FF" opacity=".13"/>
+  <text x="48" y="572" font-family="'Segoe UI', Arial, sans-serif" font-size="8.8" font-weight="600" letter-spacing="1.05" fill="#958CAB">Custom Artwork · Created for this Player</text>
+</svg>
